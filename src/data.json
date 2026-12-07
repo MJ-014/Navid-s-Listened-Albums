@@ -7006,5 +7006,89 @@
         "album": "Let It Be",
         "date": "1970-05-18",
         "cover": "https://i1.sndcdn.com/artworks-2eac873b-322a-4710-8b47-51e9269c94a0-0-t300x300.jpg"
+    },
+    {
+            "artist": "Hoobastank",
+            "album": "The Reason",
+            "date": "2003-12-09",
+            "cover": "https://i1.sndcdn.com/artworks-90689383-4714-470f-92c0-d640f3b18964-0-t300x300.jpg"
+    },
+    {
+            "artist": "The Beatles",
+            "album": "Let It Be... Naked",
+            "date": "2003-11-17",
+            "cover": "https://i1.sndcdn.com/artworks-1b7a9ba6-09e8-4edd-89fc-1beb71532f50-0-t300x300.jpg"
+    },
+    {
+            "artist": "John Lennon / Plastic Ono Band",
+            "album": "John Lennon / Plastic Ono Band",
+            "date": "1970-12-11",
+            "cover": "https://i1.sndcdn.com/artworks-6a0c14ac-68d1-4cc8-898a-a2de27d1d5b0-0-t300x300.jpg"
+    },
+    {
+            "artist": "John Lennon",
+            "album": "Imagine",
+            "date": "1971-09-09",
+            "cover": "https://i1.sndcdn.com/artworks-f0371202-981d-463e-9b7f-675d4f5c1a50-0-t300x300.jpg"
+    },
+    {
+            "artist": "Paul McCartney and Wings",
+            "album": "Band on the Run",
+            "date": "1973-12-07",
+            "cover": "https://i1.sndcdn.com/artworks-d0d33137-018f-4c40-a585-cd6026d11f1f-0-t300x300.jpg"
+    },
+    {
+            "artist": "George Harrison",
+            "album": "All Things Must Pass",
+            "date": "1970-11-30",
+            "cover": "https://i1.sndcdn.com/artworks-79ad83f1-5d7d-45f1-8918-bbda32494185-0-t300x300.jpg"
+    },
+    {
+            "artist": "The Beatles",
+            "album": "Past Masters",
+            "date": "1988-10-24",
+            "cover": "https://i1.sndcdn.com/artworks-afdd7364-afa7-403b-bf65-8578c442ad24-0-t300x300.jpg"
+    },
+    {
+            "artist": "Madonna",
+            "album": "Confessions on a Dance Floor",
+            "date": "2005-11-15",
+            "cover": "https://i1.sndcdn.com/artworks-5b33bc7c-5a97-473a-bc4e-0f8f1603727e-0-t300x300.jpg"
+    },
+    {
+            "artist": "Cap'n Jazz",
+            "album": "Analphabetapolothology",
+            "date": "1998-01-08",
+            "cover": "https://f4.bcbits.com/img/a1139886656_6.jpg"
+    },
+    {
+            "artist": "Orchid",
+            "album": "Dance Tonight! Revolution Tomorrow!",
+            "date": "2000-12-04",
+            "cover": "https://f4.bcbits.com/img/a0943889165_6.jpg"
+    },
+    {
+            "artist": "The Brave Little Abacus",
+            "album": "Just Got Back from the Discomfort We're Alright",
+            "date": "2010-05-29",
+            "cover": "https://f4.bcbits.com/img/a3207315401_6.jpg"
+    },
+    {
+            "artist": "Descendents",
+            "album": "Milo Goes to College",
+            "date": "1982-09-04",
+            "cover": "https://i1.sndcdn.com/artworks-4bd26d82-74d5-4f2e-80ad-73a748dd33a1-0-t300x300.jpg"
+    },
+    {
+            "artist": "D.I.",
+            "album": "Horse Bites, Dog Cries",
+            "date": "1986-01-01",
+            "cover": "https://i1.sndcdn.com/artworks-50b59d88-6d5c-42ff-a39b-6819aa1a2cff-0-t300x300.jpg"
+    },
+    {
+            "artist": "The Arrogant Sons of Bitches",
+            "album": "Three Cheers for Disappointment",
+            "date": "2006-01-17",
+            "cover": "https://i1.sndcdn.com/artworks-55e0f55d-59a1-4b6e-94c4-fe257759523c-0-t300x300.jpg"
     }
 ]
