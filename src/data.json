@@ -7090,5 +7090,41 @@
             "album": "Three Cheers for Disappointment",
             "date": "2006-01-17",
             "cover": "https://i1.sndcdn.com/artworks-55e0f55d-59a1-4b6e-94c4-fe257759523c-0-t300x300.jpg"
+    },
+    {
+            "artist": "Sex Pistols",
+            "album": "Never Mind The Bollocks Here's The Sex Pistols",
+            "date": "1977-10-28",
+            "cover": "https://i1.sndcdn.com/artworks-80e21b82-b699-46d7-be28-7f0863cb9c9c-0-t300x300.jpg"
+    },
+    {
+            "artist": "Minor Threat",
+            "album": "Complete Discography",
+            "date": "1989-01-01",
+            "cover": "https://i1.sndcdn.com/artworks-1367ed00-c585-4ba6-84df-cce1b9d8c852-0-t300x300.png"
+    },
+    {
+            "artist": "Dead Kennedys",
+            "album": "Fresh Fruit for Rotting Vegetables",
+            "date": "1980-09-02",
+            "cover": "https://i1.sndcdn.com/artworks-c9229982-b9eb-426e-bd2c-a74cfe634cd5-0-t300x300.jpg"
+    },
+    {
+            "artist": "Dead Kennedys",
+            "album": "Plastic Surgery Disasters",
+            "date": "1982-11-16",
+            "cover": "https://upload.wikimedia.org/wikipedia/en/2/21/Dead_Kennedys_-_Plastic_Surgery_Disasters_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+    },
+    {
+            "artist": "Dead Kennedys",
+            "album": "Frankenchrist",
+            "date": "1985-10-01",
+            "cover": "https://i1.sndcdn.com/artworks-953afd24-4043-46a8-9822-c49d3560628a-0-t300x300.jpg"
+    },
+    {
+            "artist": "Dead Kennedys",
+            "album": "Bedtime For Democracy",
+            "date": "1986-11-01",
+            "cover": ""
     }
 ]
