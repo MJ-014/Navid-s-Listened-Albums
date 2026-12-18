@@ -7117,6 +7117,12 @@
     },
     {
             "artist": "Dead Kennedys",
+            "album": "In God We Trust, Inc.",
+            "date": "1981-11-01",
+            "cover": "https://lastfm.freetls.fastly.net/i/u/79bc436f23964cfcb3c1f724c51b22c5"
+    },
+    {
+            "artist": "Dead Kennedys",
             "album": "Frankenchrist",
             "date": "1985-10-01",
             "cover": "https://i1.sndcdn.com/artworks-953afd24-4043-46a8-9822-c49d3560628a-0-t300x300.jpg"
