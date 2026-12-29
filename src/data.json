@@ -7129,8 +7129,104 @@
     },
     {
             "artist": "Dead Kennedys",
-            "album": "Bedtime For Democracy",
+            "album": "Bedtime for Democracy",
             "date": "1986-11-01",
-            "cover": ""
+            "cover": "https://i1.sndcdn.com/artworks-c7441182-6fff-455c-84ec-9a338ea66a84-0-t300x300.jpg"
+    },
+    {
+            "artist": "Linkin Park",
+            "album": "Minutes to Midnight",
+            "date": "2007-05-15",
+            "cover": "https://i1.sndcdn.com/artworks-631145f5-6a0a-4464-85d2-322b5be08077-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Taak",
+            "date": "1993-07-05",
+            "cover": "https://lastfm.freetls.fastly.net/i/u/eba699de907942fda3e350ca53a18c0c"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Farangis",
+            "date": "1993-08-05",
+            "cover": "https://i1.sndcdn.com/artworks-XOZ7hfWzzza0ovXR-WJtQTQ-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Ghesehe Golo Tagarg",
+            "date": "1994-12-07",
+            "cover": "https://i1.sndcdn.com/artworks-pOidvoedWcGR-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Havaye Khooneh",
+            "date": "1996-05-10",
+            "cover": "https://i1.sndcdn.com/artworks-ATmwgtrVVEj7-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "The Story of Amir",
+            "date": "1996-10-21",
+            "cover": "https://i1.sndcdn.com/artworks-frye0jsgcazfEAe1-60xQyw-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Glass Frame",
+            "date": "1998-01-01",
+            "cover": "https://i1.sndcdn.com/artworks-a1eea77e-b86f-4b08-aab9-9d6fc6edda2f-0-t300x300.jpg"
+    },
+    {
+            "artist": "tristone",
+            "album": "homer kill marge - official soundtrack",
+            "date": "2026-05-11",
+            "cover": "https://f4.bcbits.com/img/a3270272449_6.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Farangis",
+            "date": "1999-05-11",
+            "cover": "https://lastfm.freetls.fastly.net/i/u/8a9147e154b747cf9a377ab8b7f1667f"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Shokoufehaye Kaviri",
+            "date": "2002-04-12",
+            "cover": "https://i1.sndcdn.com/artworks-000028781725-z39r1z-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi, Masoud Fardmanesh",
+            "album": "Hadeseh",
+            "date": "2003-08-18",
+            "cover": "https://i1.sndcdn.com/artworks-dDxY7qR62tql-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Neghab",
+            "date": "2004-02-10",
+            "cover": "https://i1.sndcdn.com/artworks-iLu0DKHLjkpp-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Bee Sarzamintar Az Baad",
+            "date": "2005-08-06",
+            "cover": "https://i1.sndcdn.com/artworks-000105045632-jdhxz6-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Roozhaye Bikhatereh",
+            "date": "2006-12-07",
+            "cover": "https://i1.sndcdn.com/artworks-bgK26adXai6G-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Yadegari",
+            "date": "2011-02-12",
+            "cover": "https://i1.sndcdn.com/artworks-0PyMnfhztsNz-0-t300x300.jpg"
+    },
+    {
+            "artist": "Siavash Ghomayshi",
+            "album": "Sargozasht",
+            "date": "2017-07-02",
+            "cover": "https://i1.sndcdn.com/artworks-000259239419-3rijre-t300x300.jpg"
     }
 ]
